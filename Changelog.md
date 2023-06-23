@@ -13,3 +13,9 @@
 
 ## 0.0.4 (Planned)
 * Support for Displays, e-Ink Display Integration
+* Improved OpenAI Module (Bot Personality; Prompting)
+
+## Later (Planned)
+* OpenAI Function Calling
+* AI Longterm Memory
+* AI Character-Development
