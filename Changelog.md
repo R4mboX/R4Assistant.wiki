@@ -1,6 +1,6 @@
-## 0.0.1 (Initial Release - Current)
+## 0.0.1 (Initial Release)
 
-## 0.0.2 (In Progress, not uploaded)
+## 0.0.2 (Current)
 * Added Dummy-Modules
 * R4Master forwards App-Path to Modules. Modules can customize that Path (Add Subfolders, etc)
 * added Init() Function to each Module.
